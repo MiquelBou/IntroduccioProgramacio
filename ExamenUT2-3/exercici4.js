@@ -14,4 +14,4 @@ let servei = prompt(`El servei esta aturat: (si/no)`);
         case software:
             console.log(`48hores, *Suport d'aplicacions*`)
             break;
-    } //no funciona el switch 
+    } //no funciona el switch
