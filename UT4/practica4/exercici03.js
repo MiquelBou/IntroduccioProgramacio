@@ -5,7 +5,7 @@ let negatius = 0;
 let zeros = 0;
 
 for (let i = 0; i < 10; i++) {
-    let numero = prompt("Introdueix un número: ");
+    let numero = prompt("Introdueix un numero: ");
     if (numero > 0) {
         positius++;
     } else if (numero < 0) {
@@ -15,6 +15,6 @@ for (let i = 0; i < 10; i++) {
     }
 }
 
-console.log("Números positius: " + positius);
-console.log("Números negatius: " + negatius);
-console.log("Zeros: " + zeros);
+console.log(`Numeros positius: ${positius}`)
+console.log(`Numeros negatius: ${negatius}`)
+console.log(`Zeros: ${zeros}`)

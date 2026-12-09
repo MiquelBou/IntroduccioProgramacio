@@ -1,6 +1,6 @@
 const prompt = require('prompt-sync')();
 
-let numero = Number(prompt("Introdueix un número: "));
+let numero = Number(prompt("Introdueix un numero: "));
 
 let suma = 0;
 let i = 1;
